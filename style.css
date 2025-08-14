@@ -1,0 +1,110 @@
+body{
+    background-image: url(yıldız.girf.webp);
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.kapsayici{
+    width: 600px;
+    height: 600px;
+    border: 2px solid black;
+    margin: auto;
+    margin-top: 100px;
+    padding: 15px;
+    background-color: yellow;
+}
+
+.kutu1, .kutu2, .kutu3{
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+}
+
+.kutu1{
+    background-color: green;
+}
+
+.kücük-kutu1{
+    width: 75px;
+    height: 75px;
+    background-color: orange;
+    margin-left: 30px;
+    margin-top: 40px;
+    border-radius: 50%;
+    transition: all 0.5s;
+    overflow: hidden;
+
+}
+
+.kutu2{
+    margin-left: 200px;
+    margin-top: 40px;
+    background-color: orange;
+    
+
+}
+
+.kücük-kutu2{
+    width: 75px;
+    height: 75px;
+    background-color: darkred;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 50%;
+    padding: 15px;
+    transition: all 0.3s;
+}
+
+.kücük-kutu2:hover{
+    background-color: red;
+    
+    
+}
+
+.kücük-kutu2:hover .yt-logo{
+    transform: scale(1.1);
+    rotate: 360deg;
+    transition: all 0.3s;
+}
+
+.kutu3{
+    margin-left: 400px;
+    margin-top: 50px;
+    background-color: blue;
+}
+
+.kücük-kutu-3{
+    width: 75px;
+    height: 75px;
+    background-color: green;
+    margin-left: 60px;
+    margin-top: 60px;
+    border-radius: 50%;
+
+
+}
+
+.kücük-kutu1 a .instagram-logo{
+    width: 100%;
+    border-radius: 50%;
+     transition: all 0.5s;
+}
+
+.kücük-kutu1:hover img {
+    scale: 1.2;
+    rotate: 360deg;
+}
+
+.kücük-kutu2 a .yt-logo{
+    width: 100%;
+    border-radius: 50%;
+}
+
+.kücük-kutu-3 a .fc-logo{
+    width: 100%;
+    border-radius: 50%;
+}
